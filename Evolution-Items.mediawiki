@@ -1,5 +1,5 @@
 ==Introduction==
-To accommodate numerous new Pokemon, KEP adds _many_ evolution items to the game, which are made available in various places. A focal point of adding variety to the way Pokemon evolve - but also a very powerful feature - evolution items will likely affect your playthrough in one way or another.
+To accommodate numerous new Pokemon, KEP adds '''many''' evolution items to the game, which are made available in various places. A focal point of adding variety to the way Pokemon evolve - but also a very powerful feature - evolution items will likely affect your playthrough in one way or another.
 
 With some Pokemon being the "hold an item and trade" types, we are using Pokemon Legends: Arceus's feature where these items are simply turned into evolution stone-style items themselves. These include the Metal Coat, Protector, Black Augurite, Up-Grade, and Dubious Disc. They are accessible in the main story, albeit hidden away, but are renewable in the post-game.
 
