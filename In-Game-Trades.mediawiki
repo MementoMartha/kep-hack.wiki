@@ -1,0 +1,107 @@
+==Introduction==
+KEP makes significant upgrades to In-Game Trades, boosting their variety and restoring trade evolution features that are seen in Blue JP and Yellow. These can be divided into three distinct types: standard trades, regional form trades, and the trader NPC who evolves your trade-evolving Pokemon for you. This, overall, translates the original trading experience into single player.
+
+Changes made to the core system are as follows;
+* Boosted EXP is removed
+* Obedience is nullified
+* Nicknames can be changed at the Name Rater
+* The 16 In-Game Trade Limit is removed
+* Evolution via an In-Game Trade is made possible
+
+Being a new starter, Pikachu's eventual arrival to Gorochu or Alolan Raichu makes it KEP's representative for the evolution method, while Eevee is the evolution stone representative.
+
+==Trader NPC==
+A Trader NPC is featured in Cinnabar Lab's trade room to allow for evolving in-game trade evolutions without requiring another game. When doing this, the OT, ID, and statistical traits are preserved, making the NPC effectively a really snazzy evolution stone. This is done with the understanding that trading is an evolution method in and of itself, and thus should not be excluded from the game like it is in some ROM Hacks, nullifying it through level-based evolution. Cinnabar Lab was the chosen location for theming and to balance the extremely strong trade evolutions RBY has, chief among them Alakazam.
+
+The following Pokemon evolve via trade, and thus require Cinnabar Island access to evolve:
+{|class="wikitable sortable"
+!Pokemon!!Evolution!!Notes
+|-
+|Graveler||Golem||
+|-
+|Kadabra||Alakazam||
+|-
+|Machoke||Machamp||
+|-
+|Haunter||Gengar||
+|-
+|Seadra||Kingdra||
+|-
+|Raichu||Gorochu||Reference to the mistranslated man in Cinnabar Lab
+|-
+|Primeape||Annihilape||
+|-
+|}
+
+==List of Standard In-Game Trades==
+Standard In-Game Trades are preserved, with iconic and quality ones being maintained. Trade evolutions are featured here as well to showcase the mechanic in-game, something that Blue JP and Yellow do well. Galarian Cross-Generation Evolutions are added to the S.S. Anne.
+{|class="wikitable sortable"
+!Pokemon Given!!Pokemon Received!!Nickname!!Location!!Notes
+|-
+|Poliwhirl||Jynx||LOLA||Cerulean City||
+|-
+|Abra||Mr. Mime||MARCEL||Route 2 Trade House||
+|-
+|Butterfree||Beedrill||CHIKUCHIKU||Route 11 Gate||Well-known unused trade
+|-
+|Haunter||Kadabra||HARRY||Citrine City Pokemon Centre||New, nickname based on Harry Houdini
+|-
+|Spearow||Farfetch'd||DUX||Vermillion Trade House||
+|-
+|Persian||Tauros||JIMBO||Cinnabar Lab Fossil Room||From JP Blue, nickname from localisation leaks
+|-
+|Machoke||Haunter||MICHELLE||TBA||From JP Blue, nickname from localisation leaks
+|-
+|Kadabra||Graveler||JENNY||Cinnabar Lab Trade Room||From JP Blue, nickname from localisation leaks
+|-
+|Venonat||Tangela||CRINKLES||Cinnabar Lab Trade Room||
+|-
+|Cubone||Machoke||RICKY||Underground Path (Route 5)||From Yellow
+|-
+|Mr. Mime||Mr. Rime||CHURCHILL||S. S. Anne||Nickname based on Winston Churchill, who Mr. Rime somewhat resembles.
+|-
+|Persian||Perrserker||ERIK||S. S. Anne||Nickname based on Erik the Red, a famous viking
+|-
+|Maddamu||Sirfetch'd||LANCELOT||S. S. Anne||Nickname based on Sir Lancelot of Arthurian mythology
+|}
+
+==Regional Trades==
+KEP adds the Regional Traders from Pokemon Let's Go Pikachu and Let's Go Eevee, expanding on the feature further. In these games, they are in most Pokemon Centres, which is replicated here. While some are version exclusive, this has been delimited by adding Alolan Raticate to Viridian and Alolan Golem to Pewter. 
+
+Galarian and Paldean forms are added to the S. S. Anne, which returns after getting the Marsh Badge, making it much more useful later on. These trades are not currently repeatable, and due to the 251-Pokemon limit this hack currently has, only the evolved forms are available.
+
+{|class="wikitable sortable"
+!Pokemon!!Regional Form||Location
+|-
+|Raticate||Alolan||Viridian City
+|-
+|Golem||Alolan||Pewter City
+|-
+|Ninetales||Alolan||Cerulean City
+|-
+|Persian||Alolan||Vermilion City
+|-
+|Dugtrio||Alolan||Lavender Town
+|-
+|Sandslash||Alolan||Celadon City
+|-
+|Raichu||Alolan||Saffron City
+|-
+|Marowak||Alolan||Fuchsia City
+|-
+|Muk||Alolan||Cinnabar Island
+|-
+|Exeggutor||Alolan||Indigo Plateau
+|-
+|Raticate||Alolan||Viridian City
+|-
+|Slowbro||Galarian||S. S. Anne
+|-
+|Slowking||Galarian||S. S. Anne
+|-
+|Rapidash||Galarian||S. S. Anne
+|-
+|Weezing||Galarian||S. S. Anne
+|-
+|Tauros||Paldean (All Breeds)||S. S. Anne
+|}
