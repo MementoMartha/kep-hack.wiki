@@ -1,3 +1,5 @@
+<img align="right" width="250" height="250" src="https://github.com/PlagueVonKarma/gen1expansionpack/blob/main/sprites/front/moltres-galar.png?raw=true">
+
 Welcome to the Kanto Expansion Pak (KEP) Wiki!
 
 # Introduction
