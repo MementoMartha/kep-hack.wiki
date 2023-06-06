@@ -40,5 +40,5 @@ The glitch happens by defeating an opposing Pokemon while levelling up the respe
 |-
 |Dubious Disc||Porygon2||Cinnabar Island||Citrine City||Porygon-Z
 |-
-|Candy Jar||Meltan||Silph Co.||None||Melmetal
+|Candy Jar||Meltan||Indigo Plateau||None||Melmetal
 |}
