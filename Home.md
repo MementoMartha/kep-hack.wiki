@@ -9,6 +9,7 @@ Many quality-of-life changes are also made with the aim of making the game faste
 
 # Walkthrough Contents
 * [Pallet Town & Viridian City](https://github.com/PlagueVonKarma/kep-hack/wiki/Pallet-Town-&-Viridian-City)
+* [Viridian Forest & Pewter City](https://github.com/PlagueVonKarma/kep-hack/wiki/Viridian-Forest-&-Pewter-City)
 
 # Philosophy
 KEP is made with the preconceived notion of Pokemon Red and Blue being among the best games on the Game Boy. The games are indeed flawed, but in the same way that modern "best of all time" games like Legend of Zelda: Breath of the Wild and The Witcher 3 are. When improving the game, it is not with the retrospective judgement from later generations, but with the idea of propelling the experience that people enjoy further. It doesn't need to be FireRed/LeafGreen or Let's Go: Otherwise, I would be modding them, not Red/Blue. KEP is squarely focused on being an improvement to the original Red and Blue in a way that one familiar with the vanilla experience would expect.
