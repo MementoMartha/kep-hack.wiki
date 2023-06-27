@@ -1,0 +1,173 @@
+==Route 2==
+As you enter Route 2 after meeting the caffeine-addicted old man, you'll see Viridian Forest on the horizon! Let's set off. Maybe you found another Potion on the way...
+
+{|class="wikitable sortable"
+!Pokemon!!Level Range!!Probability
+|-
+|Rattata||4||19.9%
+|-
+|Pidgey||3-4||35.2%
+|-
+|Konya||2-3||15.3%
+|-
+|Caterpie||2-3||10.2%
+|-
+|Weedle||2-3||14.9%
+|}
+
+If you return here from Diglett's Cave later, if you caught an Abra, you can trade with a Game Boy-holding kid for a Mr. Mime! It's one of few Psychic-types to get the powerful Thunderbolt. It's also possible for you to get the HM for Flash, which will let you see some new items in Rock Tunnel...
+
+==Viridian Forest==
+Viridian Forest is filled choc-full of Bug-type Pokemon, and the Bug Catchers are here to catch them all! Let's go on a hunt of our own. As you reach the end, you'll see that the final Bug Catcher has a Pokemon you can't normally find in this area. The little scamp!
+
+{|class="wikitable sortable"
+!Pokemon!!Level Range!!Probability
+|-
+|Caterpie||4-5||29.7%
+|-
+|Weedle||4-5||25.0%
+|-
+|Kokana||4-5||14.1%
+|-
+|Pidgey||4||15.2%
+|-
+|Kakuna||7||5.1%
+|-
+|Metapod||7||5.1%
+|-
+|Pidgeotto||9||1.2%
+|}
+
+<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/kokana.png">
+
+Kokana? Well, it's a rather posh little lad, a Bowler Hat-wearing Weedle, if you will. It's a third "regional bug" that can evolve into a punchy, dapper, beetle Pokemon! It's a little rarer than the other ones, as it likes to gnaw on tree roots! 
+
+Anyway, Pewter City is within sight!
+
+==Pewter City==
+Pewter City, the grey city of grit. There's a lot to be found here, but it seems Brock's biggest fan isn't around today. 
+
+===Pewter Museum of Science===
+If you look around the Pewter Museum of Science, you'll see a very interesting book featuring what seems to be ancient Pokemon...but it's probably a load of baloney. If you go upstairs, there's a strange man rambling near the Space Shuttle Columbia as well...hmm. He gives you something useful, though, so I guess he can have his rant.
+
+With your brain fully inundated with science, let's head over to the local Gym, where you can earn your first proper Gym Badge!
+
+===Pewter Gym===
+<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/trainers/brock.png?raw=true">
+
+Brock has brought a new Pokemon to his team: The extinct Pokemon Decilla! It seems to know some rare moves, too! He's not the easiest trainer to take down, so you can skip him, but if you return, he'll be even stronger!
+
+{|class="wikitable sortable"
+!colspan="3"|Leader Brock
+|-
+!colspan="9"|No Badges
+|-
+!Pokemon!!Level!!Moves
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/geodude.png">||Level 10||Tackle
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/decilla.png">||Level 11||Tackle, Growl,<br>Substitute
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/onix.png">||Level 13||Tackle, Screech, Bide
+|-
+!colspan="9"|1 Badge
+|-
+!Pokemon!!Level!!Moves
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/geodude.png">||Level 19||Tackle, Defense Curl, Rock Throw
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/kabuto.png">||Level 18||Scratch, Leer
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/decilla.png">||Level 19||Tackle, Growl,<br>Substitute
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/onix.png">||Level 21||Tackle, Screech, Rock Throw, Bide
+|-
+!colspan="9"|2 Badges
+|-
+!Pokemon!!Level!!Moves
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/graveler.png">||Level 22||Tackle, Defense Curl,<br>Rock Throw, Self-Destruct
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/omanyte.png">||Level 21||Water Gun, Withdraw
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/kabuto.png">||Level 21||Scratch, Leer
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/decilla.png">||Level 23||Tackle, Growl,<br>Substitute
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/onix.png">||Level 24||Tackle, Screech,<br>Bind, Rock Throw
+|-
+!colspan="9"|3 Badges
+|-
+!Pokemon!!Level!!Moves
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/graveler.png">||Level 29||Tackle, Defense Curl,<br>Rock Throw, Self-Destruct
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/omanyte.png">||Level 28||Water Gun, Withdraw
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/kabuto.png">||Level 29||Scratch, Leer
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/decilla.png">||Level 29||Tackle, Growl,<br>Substitute
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/onix.png">||Level 31||Rage, Screech,<br>Bind, Rock Throw
+|-
+!colspan="9"|4 Badges
+|-
+!Pokemon!!Level!!Moves
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/golem.png">||Level 38||Rock Throw, Self-Destruct,<br>Harden, Earthquake
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/omanyte.png">||Level 37||Water Gun, Withdraw,<br>Horn Attack
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/kabuto.png">||Level 37||Scratch, Leer, Absorb
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/nidoreign.png">||Level 38||Tackle, Spike Cannon,<br>Poison Sting, Thrash
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/gyaoon.png">||Level 40||Roar, Growl,<br>Screech, Rock Throw
+|-
+!colspan="9"|5 Badges
+|-
+!Pokemon!!Level!!Moves
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/golem.png">||Level 41||Rock Throw, Self-Destruct,<br>Harden, Earthquake
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/omastar.png">||Level 40||Water Gun, Withdraw,<br>Horn Attack, Leer
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/kabutops.png">||Level 41||Scratch, Leer,<br>Absorb, Slash
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/nidoreign.png">||Level 43||Tackle, Spike Cannon,<br>Poison Sting, Thrash
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/gyaoon.png">||Level 43||Roar, Growl,<br>Screech, Rock Throw
+|-
+!colspan="9"|6 Badges
+|-
+!Pokemon!!Level!!Moves
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/golem.png">||Level 45||Explosion, Self-Destruct,<br>Harden, Earthquake
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/omastar.png">||Level 44||Spike Cannon, Withdraw,<br>Horn Attack, Leer
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/kabutops.png">||Level 45||Scratch, Leer,<br>Absorb, Slash
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/nidoreign.png">||Level 45||Tackle, Spike Cannon,<br>Poison Sting, Thrash
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/gyaoon.png">||Level 47||Rock Slide, Growl,<br>Screech, Rock Throw
+|-
+!colspan="9"|Rematch
+|-
+!Pokemon!!Level!!Moves
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/golem.png">||Level 66||Explosion, Earthquake,<br>Harden, Self-Destruct
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/omastar.png">||Level 67||Hydro Pump, Spike Cannon,<br>Leer, Horn Attack
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/kabutops.png">||Level 67||Hydro Pump, Leer<br>Slash, Absorb
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/arcanineh.png">||Level 67||Flamethrower, Agility,<br>Rock Slide, Take Down
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/kleavor.png">||Level 67||Rock Slide, Agility<br>Swords Dance, Slash
+|-
+|<img align="center" width="100" height="100" src="https://github.com/PlagueVonKarma/kep-hack/blob/master/gfx/pokemon/front/gyaoon.png">||Level 70||Rock Slide, Roar<br>Rock Throw, Screech
+|-
+|}
+
+Whether you fight Brock or not, onward to Mt. Moon!
