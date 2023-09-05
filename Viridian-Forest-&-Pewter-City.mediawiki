@@ -35,6 +35,8 @@ Viridian Forest is filled choc-full of Bug-type Pokemon, and the Bug Catchers ar
 |-
 |Metapod||7||5.1%
 |-
+|Kotora||3||4.3%
+|-
 |Pidgeotto||9||1.2%
 |}
 
