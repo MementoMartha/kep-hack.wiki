@@ -66,9 +66,9 @@ Standard In-Game Trades are preserved, with iconic and quality ones being mainta
 |}
 
 ==Regional Trades==
-KEP adds the Regional Traders from Pokemon Let's Go Pikachu and Let's Go Eevee, expanding on the feature further. In these games, they are in most Pokemon Centres, which is replicated here. While some are version exclusive, this has been delimited by adding Alolan Raticate to Viridian and Alolan Golem to Pewter. 
+KEP adds the Regional Traders from Pokemon Let's Go Pikachu and Let's Go Eevee, expanding on the feature further. In these games, they are in most Pokemon Centres, which is replicated here. While some are version-exclusive, this has been delimited by adding Alolan Raticate to Viridian and Alolan Golem to Pewter. 
 
-Galarian and Paldean forms are added to the S. S. Anne, which returns after getting the Marsh Badge, making it much more useful later on. These trades are not currently repeatable, and due to the 251-Pokemon limit this hack currently has, only the evolved forms are available.
+Galarian and Paldean forms are added to the S. S. Anne, which returns after getting the Marsh Badge, making it much more useful later on. These trades are not currently repeatable, and due to the 251-Pokemon limit this hack currently has, only the evolved forms are available. The Hisuian forms can be obtained through Bill and his grandfather, though they are also available in a certain post-game location later!
 
 {|class="wikitable sortable"
 !Pokemon!!Regional Form||Location
@@ -79,6 +79,8 @@ Galarian and Paldean forms are added to the S. S. Anne, which returns after gett
 |-
 |Ninetales||Alolan||Cerulean City
 |-
+|Arcanine||Hisuian||Cerulean City
+|-
 |Persian||Alolan||Vermilion City
 |-
 |Dugtrio||Alolan||Lavender Town
@@ -88,6 +90,8 @@ Galarian and Paldean forms are added to the S. S. Anne, which returns after gett
 |Raichu||Alolan||Saffron City
 |-
 |Marowak||Alolan||Fuchsia City
+|-
+|Electrode||Hisuian||Viridian City
 |-
 |Muk||Alolan||Cinnabar Island
 |-
