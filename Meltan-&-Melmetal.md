@@ -6,7 +6,7 @@ Meltan and Melmetal are Mythical Steel-type Pokemon first introduced in Pokemon 
 # Meltan & the Mystery Box
 <img align="right" width="100" height="100" src="https://archives.bulbagarden.net/media/upload/0/0b/GO_Mystery_Box_artwork.png">
 
-Meltan is obtained in KEP by opening the Mystery Box, which can be found in the Safari Zone, much like how Meltan is obtained in the GO Park in LGPE. On use, the Mystery Box will replace all wild encounters with Meltan until the player leaves the location. The Mystery Box is not consumed on use and can be used at any time. 
+Meltan is obtained in KEP by opening the Mystery Box, which can be found in the Safari Zone, much like how Meltan is obtained in the GO Park in LGPE. On use, the Mystery Box will replace all wild encounters with Meltan until the player leaves the location. The Mystery Box is not consumed on use and can be used at any time. Meltan has a catch rate of 3 - the same as the Metagross line in modern games - so they're not very easy to catch! Bring lots of Ultra Balls!
 
 Using the Mystery Box in an area with no wild encounters will not spawn a Meltan, as, well, there are no wild encounters to trigger...
 
