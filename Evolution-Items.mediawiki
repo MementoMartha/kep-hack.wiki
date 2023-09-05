@@ -28,7 +28,7 @@ The glitch happens by defeating an opposing Pokemon while levelling up the respe
 |-
 |Heart Stone||Slowpoke, Poliwhirl, Marowak, Eevee||TBA||Celadon City||Politoed
 |-
-|Poison Stone||Gloom, Weepinbell, Nidorino, Nidorina, Eevee||Mt. Moon Crater||Celadon City||Tsubomitto
+|Poison Stone||Gloom, Weepinbell, Nidorino, Nidorina, Eevee||Mt. Moon Crater||Celadon City||Belignan
 |-
 |Metal Coat||Scyther, Pinsir, Onix, Ditto||TBA||Citrine City||Steelix
 |-
