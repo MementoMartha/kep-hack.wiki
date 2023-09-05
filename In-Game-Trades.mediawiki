@@ -62,7 +62,7 @@ Standard In-Game Trades are preserved, with iconic and quality ones being mainta
 |-
 |Persian||Perrserker||ERIK||S. S. Anne||Nickname based on Erik the Red, a famous viking
 |-
-|Maddamu||Sirfetch'd||LANCELOT||S. S. Anne||Nickname based on Sir Lancelot of Arthurian mythology
+|Luxwan||Sirfetch'd||LANCELOT||S. S. Anne||Nickname based on Sir Lancelot of Arthurian mythology
 |}
 
 ==Regional Trades==
