@@ -5,11 +5,6 @@ With some Pokemon being the "hold an item and trade" types, we are using Pokemon
 
 Keeping prototype content in mind, the Heart and Poison Stones make an appearance from the SpaceWorld '97 demo of Gold and Silver, being applicable to the Pokemon it was originally used for, along with some expansion.
 
-==Evolution Stone Glitch, now a Feature!==
-The Evolution Stone Glitch is being made a feature by moving the Pokemon's constants, making them thematically appropriate for each stone. 
-
-The glitch happens by defeating an opposing Pokemon while levelling up the respective Pokemon of your own that wants to evolve. For example, if you defeat an Electivire and level up a Pikachu in the process, it will evolve into a Raichu after the battle. Thus, you have a way to conserve evolution stones and money throughout the game, as long as you know the Pokemon and where to reliably access it.
-
 ==Evolution Table==
 {|class="wikitable sortable"
 !Item!!Applicable Pokemon!!Location(s)!!Purchase Location!!Evolution Stone Glitch Pokemon
